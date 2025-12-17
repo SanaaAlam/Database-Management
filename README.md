@@ -1,0 +1,1 @@
+This repository contains the end-to-end design and implementation of a relational database system. As a Data Science student, I developed these assignments to demonstrate proficiency in Schema Design, Data Integrity, SQL Optimization, and Relational Algebra.
